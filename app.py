@@ -4,7 +4,8 @@ app = Flask(__name__)
 
 @app.route("/")
 def hello():
-    return "Hello CI/CD! from ashwin"
+    print('hello world')
+    return "Hello CI/CD! from anil"
 
 if __name__ == "__main__":
     app.run()
